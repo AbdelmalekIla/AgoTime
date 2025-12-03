@@ -1,0 +1,30 @@
+{
+  "name": "agotime",
+  "version": "1.0.1",
+  "description": "A lightweight JavaScript module for human-friendly relative time formatting",
+  "main": "index.js",
+  "type": "commonjs",
+  "exports": {
+    ".": {
+      "require": "./index.js",
+      "import": "./index.js"
+    }
+  },
+  "scripts": {
+    "example": "node example.js"
+  },
+  "keywords": [
+    "time",
+    "ago",
+    "relative",
+    "date",
+    "format",
+    "human-friendly",
+    "timeago"
+  ],
+  "author": "Abdelmalek Benali",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
